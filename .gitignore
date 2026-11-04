@@ -1,4 +1,7 @@
 .env
-node_modules/
-amazon.json
-package-lock.json
+.venv/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+linkedin.json
