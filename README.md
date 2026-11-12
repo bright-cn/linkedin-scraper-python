@@ -8,7 +8,7 @@
 
 使用 Python 以 JSON 格式获取 LinkedIn 个人资料、公司、职位和帖子。无需登录 LinkedIn，也无需浏览器。基于 [Bright Data LinkedIn 爬虫工具 API](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github) 构建。
 
-使用 [Bright Data Python SDK](https://github.com/bright-cn/bright-data-sdk-python)。完整 API 文档：[LinkedIn 爬虫工具 API](https://docs.brightdata.com/products/scrapers/linkedin/introduction)。
+使用 [Bright Data Python SDK](https://github.com/bright-cn/sdk-python)。完整 API 文档：[LinkedIn 爬虫工具 API](https://docs.brightdata.com/products/scrapers/linkedin/introduction)。
 
 这里还提供：用于个人资料的单命令 CLI，以及完全不需要 Python 的 [Bright Data CLI](#linkedin-mcp-服务器和-claude-code-技能)。
 
