@@ -42,7 +42,7 @@ API 每次运行都会以不同顺序返回结果行。2026-09-18 使用三个�
 
 - 之所以会返回错误行，是因为执行器发送了 `include_errors=True`。API 默认关闭此选项。
 - 已失效的个人资料：`The profile is hidden or private.`
-- 受限流的账户：`Crawler error: Your system is sending too many of this type of request. If you need to send more, contact your Account Manager`。有效的个人资料也会因此失败。2026-09-18，在短时间内多次调用个人资料接口后观察到此情况。请等待一段时间再重新运行。
+- 受限流的账户：`Crawler error: Your system is sending too many of this type of request. If you need to send more, contact your Account Manager`。有效的个人资料也会因此失败。2026-09-18 在短时间内多次调用个人资料后出现。请等待一段时间再重新运行。
 - 请根据消息进行匹配，而不是 `error_code`。
 
 ### 会产生费用的操作
@@ -59,7 +59,7 @@ API 每次运行都会以不同顺序返回结果行。2026-09-18 使用三个�
 
 ### Bright Data CLI
 
-CLI 0.4.0（2026 年 10 月 12 日）移除了 `linkedin_person_profile` 等流水线类型名称：`bdata pipelines <type>` 现在会以状态码 1 退出。请通过数据集 ID 和方法运行爬虫工具，即 `bdata pipelines run gd_l1viktl72bvl7bjuj0 collect_by_url <url>`。请运行 `bdata pipelines search linkedin`，不要猜测 ID。README 代码块使用未固定版本的 `npx`，因此无论 `live.yml` 固定了什么版本，它始终会获取最新的 CLI。
+CLI 0.4.0（2026 年 10 月 12 日）移除了 `linkedin_person_profile` 等管道类型名称：`bdata pipelines <type>` 现在会以状态码 1 退出。请按数据集 ID 和方法运行爬虫工具：`bdata pipelines run gd_l1viktl72bvl7bjuj0 collect_by_url <url>`。运行 `bdata pipelines search linkedin`，不要猜测 ID。README 中的代码块使用未锁定版本的 `npx`，因此它始终会获取最新的 CLI，无论 `live.yml` 锁定的是哪个版本。
 
 ## API 会间歇性停滞
 
@@ -68,7 +68,7 @@ CLI 0.4.0（2026 年 10 月 12 日）移除了 `linkedin_person_profile` 等流�
 ## 在此仓库中工作
 
 - `pytest` 可离线运行，不需要令牌。`ruff check .` 必须通过。
-- CI 会在空白机器上使用 README 自身的命令进行安装。每周工作流会针对真实 API 执行 README 中的每个围栏代码块，每日工作流则会运行规模较小的实时检查。
-- 字段表位于 `<!-- fields:start -->` 和 `<!-- fields:end -->` 之间，每天重新生成。请勿手动编辑。
-- “last verified”徽章所在行由每日运行自动重写。请勿编辑。
+- CI 会在一台空白机器上使用 README 自带的命令进行安装。每周工作流会针对真实 API 执行 README 中的每个围栏代码块，并在同一次运行中执行较小规模的实时检查。
+- 字段表位于 `<!-- fields:start -->` 和 `<!-- fields:end -->` 之间，每周自动重新生成。请勿手动编辑。
+- “最后验证”徽章所在行会由每周运行自动重写。请勿编辑。
 - 保持精简：15 个文件，约 300 行 Python 代码。请勿添加重试、去重、调度、数据库、异步示例或并发功能。

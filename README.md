@@ -1,12 +1,14 @@
-[![使用 LinkedIn 爬虫工具 API 抓取 LinkedIn 数据：个人资料、公司、职位和帖子。可按 URL、姓名和关键词采集或发现数据。免费开始使用。](.github/banner.png)](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github)
+[![使用 LinkedIn 爬虫工具 API 抓取 LinkedIn 数据：个人资料、公司、职位和帖子。可按 URL、名称和关键词采集或发现数据。免费开始使用。](https://raw.githubusercontent.com/bright-cn/linkedin-scraper-python/main/.github/banner.png)](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github&utm_medium=referral&utm_content=linkedin-scraper)
 
 # Python LinkedIn 爬虫工具
 
-[![实时检查](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml) [![上次验证](https://img.shields.io/badge/last%20verified-4%20Nov%202026-brightgreen)](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml) <!-- verified: rewritten by the daily run -->
+使用 Python 将 LinkedIn 个人资料、公司、职位和帖子抓取为 JSON。无需登录 LinkedIn，也无需浏览器。基于 [Bright Data LinkedIn 爬虫工具 API](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github&utm_medium=referral&utm_content=linkedin-scraper) 构建。新账户每月可获得 5,000 个免费积分。
+
+[![实时检查](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml/badge.svg)](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml) [![上次验证](https://img.shields.io/badge/last%20verified-30%20Nov%202026-brightgreen)](https://github.com/bright-cn/linkedin-scraper-python/actions/workflows/live.yml) <!-- verified: rewritten by the weekly run -->
 
 [快速开始](#如何使用-python-抓取-linkedin-数据) · [无需登录](#无需登录即可抓取-linkedin) · [CLI](#批量-linkedin-个人资料抓取-cli) · [端点](#抓取-linkedin-个人资料公司职位和帖子) · [数据](#linkedin-个人资料数据字段json) · [错误](#linkedin-爬虫错误) · [MCP 和 Claude Code](#linkedin-mcp-服务器和-claude-code-技能) · [免费额度](#此-linkedin-爬虫工具免费吗) · [文档](https://docs.brightdata.com/products/scrapers/linkedin/introduction) · [支持](#支持)
 
-使用 Python 以 JSON 格式获取 LinkedIn 个人资料、公司、职位和帖子。无需登录 LinkedIn，也无需浏览器。基于 [Bright Data LinkedIn 爬虫工具 API](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github) 构建。
+使用 Python 获取 JSON 格式的 LinkedIn 个人资料、公司、职位和帖子。无需登录 LinkedIn，也无需浏览器。基于 [Bright Data LinkedIn 爬虫工具 API](https://www.bright.cn/products/web-scraper/linkedin?utm_source=github&utm_medium=referral&utm_content=linkedin-scraper) 构建。
 
 使用 [Bright Data Python SDK](https://github.com/bright-cn/sdk-python)。完整 API 文档：[LinkedIn 爬虫工具 API](https://docs.brightdata.com/products/scrapers/linkedin/introduction)。
 
@@ -214,7 +216,7 @@ API 在数据结构中使用 `pii: true` 将其中 8 个字段标记为个人数
 <details>
 <summary>全部 47 个字段，含类型和描述</summary>
 
-每天通过原始元数据端点从数据集结构重新生成，因此不会过时。个人资料会包含适用于它的字段：示例文件包含这 47 个字段中的 32 个，另外还有数据结构中未列出的 `timestamp` 和 `input`。
+每周通过原始元数据端点，根据数据集架构重新生成，因此不会过时。个人资料会包含适用于它的字段：示例文件包含这 47 个字段中的 32 个，以及架构中未列出的 `timestamp` 和 `input`。
 
 | 字段 | 类型 | 描述 |
 | --- | --- | --- |
@@ -295,7 +297,7 @@ API 在数据结构中使用 `pii: true` 将其中 8 个字段标记为个人数
   ...
 ```
 
-完整文件包含一份具有所有字段的个人资料，位于 [examples/sample_output.json](examples/sample_output.json)。
+包含一份个人资料及其所有字段的完整文件位于 [examples/sample_output.json](https://github.com/bright-cn/linkedin-scraper-python/blob/main/examples/sample_output.json)。
 
 </details>
 
@@ -346,12 +348,20 @@ npx -p @brightdata/cli bdata pipelines run gd_l1viktl72bvl7bjuj0 collect_by_url 
 
 ## 支持
 
-此仓库中的错误：[提交 issue](https://github.com/bright-cn/linkedin-scraper-python/issues)，并参阅 [CONTRIBUTING.md](CONTRIBUTING.md) 了解需要提供哪些信息。有关 API、你的账户或额度的任何问题，请联系 [Bright Data 支持团队](https://brightdata.zendesk.com/hc/en-us/requests/new)。
+若发现此仓库中的错误，请[提交 issue](https://github.com/bright-cn/linkedin-scraper-python/issues)；[CONTRIBUTING.md](https://github.com/bright-cn/linkedin-scraper-python/blob/main/CONTRIBUTING.md) 说明了 issue 中应包含哪些信息。有关 API、你的账户或积分的任何问题，请联系 [Bright Data 支持团队](https://brightdata.zendesk.com/hc/en-us/requests/new)。
 
 ## 许可证
 
-[Apache 2.0](LICENSE)。
+[Apache 2.0](https://github.com/bright-cn/linkedin-scraper-python/blob/main/LICENSE)。
 
 ## Node.js LinkedIn 爬虫工具
 
 Node.js 也提供相同的 LinkedIn 爬虫工具：[bright-cn/linkedin-scraper-node](https://github.com/bright-cn/linkedin-scraper-node)。
+
+## Bright Data 提供的更多开源爬虫工具
+
+其他以相同方式构建并提供实时验证示例的 Python 抓取工具：
+
+- [Python Facebook 爬虫工具](https://github.com/bright-cn/facebook-scraper)
+- [Python Instagram 抓取工具](https://github.com/bright-cn/instagram-scraper-python)
+- [Python ChatGPT 爬虫](https://github.com/bright-cn/chatgpt-scraper)
